@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(jar tf *)",
+      "Read(//c/tmp/**)",
+      "Bash(jar xf *)",
+      "Bash(javap -c org/flywaydb/database/mysql/mariadb/MariaDBDatabaseType.class)"
+    ]
+  }
+}
